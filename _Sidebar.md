@@ -1,1 +1,1 @@
-[Our Website](gladiatorsrobotics.org)
+[Our Website](www.gladiatorsrobotics.org)
